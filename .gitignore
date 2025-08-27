@@ -1,0 +1,12 @@
+env/
+__pycache__/
+*.py[cod]
+db.sqlite3
+.vscode/
+*.log
+*.pot
+*.pyc
+*.pyo
+*.swp
+*/migrations/*.py
+*/migrations/__pycache__/
